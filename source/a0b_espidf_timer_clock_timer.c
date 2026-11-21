@@ -31,7 +31,7 @@ void __a0b_espidf_timer_EXIT_CRITICAL()
 
 esp_err_t __a0b_espidf_timer_INIT(esp_timer_cb_t callback, esp_timer_handle_t *out_handle)
 {
-    esp_timer_create_args_t config = {.dispatch_method = ESP_TIMER_ISR,
+    esp_timer_create_args_t config = {.dispatch_method = ESP_TIMER_TASK,
                                       .callback = callback};
 
     return esp_timer_create(&config, out_handle);
