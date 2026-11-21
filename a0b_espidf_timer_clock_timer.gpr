@@ -13,7 +13,7 @@ limited with "a0b_timer.gpr";
 
 library project A0B_ESPIDF_Timer_Clock_Timer is
 
-   for Languages use ESPIDFAda.Crate_Languages_Ada_C;
+   for Languages use ("Ada");
    for Library_Name use "a0b_espidf_timer_clock_timer";
    for Library_Dir use ESPIDFAda.Crate_Library_Dir;
    for Object_Dir use ESPIDFAda.Crate_Object_Dir;
