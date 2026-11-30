@@ -3,6 +3,7 @@ version = "0.1.0-dev"
 website = "https://github.com/godunko/a0b_espidf_timer_clock_timer"
 description = "A0B: Clock and Timer implementation on ESP-IDF Timer"
 long-description = """
+Provides implementation of `a0b-time` and `a0b-timer` on top of ESP-IDF timer.
 """
 
 authors = ["Vadim Godunko"]
