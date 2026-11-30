@@ -22,4 +22,4 @@ generate_c = false
 generate_gpr = true
 
 [[depends-on]]
-espidfada = "*"
+espidfada = "^0.3.0"
