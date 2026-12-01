@@ -1,0 +1,22 @@
+name = "a0b_espidf_timer_clock_timer_selftest"
+version = "0.1.0"
+website = "https://github.com/godunko/a0b-espidf_timer_clock_timer"
+description = "A0B: Clock and Timer implementation on ESP-IDF Timer"
+
+authors = ["Vadim Godunko"]
+maintainers = ["Vadim Godunko <vgodunko@gmail.com>"]
+maintainers-logins = ["godunko"]
+licenses = "Apache-2.0 WITH LLVM-exception"
+
+[configuration]
+generate_ada = false
+generate_c = false
+generate_gpr = true
+
+[[depends-on]]
+a0b_time = "*"
+a0b_timer = "*"
+a0b_espidf_timer_clock_timer = "*"
+
+[[pins]]
+a0b_espidf_timer_clock_timer = { path='..' }
