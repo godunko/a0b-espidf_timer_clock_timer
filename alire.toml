@@ -1,6 +1,6 @@
 name = "a0b_espidf_timer_clock_timer"
 version = "0.1.0-dev"
-website = "https://github.com/godunko/a0b_espidf_timer_clock_timer"
+website = "https://github.com/godunko/a0b-espidf_timer_clock_timer"
 description = "A0B: Clock and Timer implementation on ESP-IDF Timer"
 long-description = """
 Provides implementation of `a0b-time` and `a0b-timer` on top of ESP-IDF timer.
@@ -20,6 +20,11 @@ provides = ["a0b_time_platform=0.1.0", "a0b_timer_platform=0.1.0"]
 generate_ada = false
 generate_c = false
 generate_gpr = true
+
+[[actions]]
+type = "test"
+directory = "selftest"
+command = ["alr", "build"]
 
 [[depends-on]]
 espidfada = "*"
